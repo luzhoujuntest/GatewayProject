@@ -1,0 +1,22 @@
+[
+  {
+    "id": "demo-service-route",
+    "uri": "lb://demo-service",
+    "predicates": [
+      {
+        "name": "Path",
+        "args": {
+          "pattern": "/ja/api/**"
+        }
+      }
+    ],
+    "filters": [
+      {
+        "name": "StripPrefix",
+        "args": {
+          "parts": "1"
+        }
+      }
+    ]
+  }
+]
